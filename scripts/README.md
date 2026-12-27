@@ -27,7 +27,7 @@ node scripts/fetch-champion-assets.js --force     # 全件を取り直す
 
 ```json
 {
-  "version": "16.14.1",
+  "version": "16.24.1",
   "locale": "ja_JP"
 }
 ```
